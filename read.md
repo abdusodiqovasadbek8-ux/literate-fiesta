@@ -86,4 +86,4 @@ Font va ranglarni modern qil
 ▶️ Ishga tushirish
 Loyihani yuklab ol
 index.html faylni och
-Brauzerda ko‘r
+Brauzerda zxCCzxCzxc
